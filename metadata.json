@@ -1,0 +1,8 @@
+{
+  "name": "PlanCourt — The Event War Room",
+  "description": "Your event plan goes on trial before you spend a single rupee. Three specialized planning agents challenge, correct, and validate event plans using a simulated multi-agent engine and independent verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
