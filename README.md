@@ -226,7 +226,7 @@ plancourt-event-warroom/
 ├── server.ts
 ├── package.json
 ├── README.md
-└── Submission Prompts.md
+└── The-Prompts-Behind-PlanCourt.md
 ```
 
 This is a high-level view of the important project files.
