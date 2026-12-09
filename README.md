@@ -251,7 +251,7 @@ The development process covered:
 
 ### Prompt Documentation
 
-📄 [Explore Submission Prompts](./Submission%20Prompts.md)
+📄 [Explore The Prompts Behind PlanCourt](./The-Prompts-Behind-PlanCourt.md)
 
 Original prompts are preserved wherever available. Reconstructed prompts are clearly identified.
 
