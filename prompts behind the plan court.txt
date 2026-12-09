@@ -1,0 +1,133 @@
+# PlanCourt – The Event War Room
+## Google AI Studio Prompt Documentation
+
+**Competition:** PromptWars × Syntax Squad  
+**Tagline:** Your event plan goes on trial before you spend a single rupee.
+
+This document records the prompts used to build, redesign and refine PlanCourt using Google AI Studio.
+
+The prompts are organized in their original development order.
+
+---
+
+## Prompt 1 – Initial Application Development
+
+**Objective:** Build the complete PlanCourt event-planning application.
+
+The initial prompt defined:
+- Event creation form and user inputs.
+- Three specialized agents: Mastermind, Workhorse and Devil's Advocate.
+- Visible courtroom workflow.
+- Objections and correction rounds.
+- Caught & Fixed feature.
+- Independent validation engine.
+- Demo mode and optional Gemini integration.
+- What-If challenges.
+- Final event dashboard.
+- Responsive UI and technical requirements.
+
+**Original prompt:** The complete initial PlanCourt build prompt, beginning with:
+
+> Build a polished, responsive AI Event Planner web application called PlanCourt.
+
+It ends with the objective of creating a competition-ready product demonstrating how three specialized agents collaborate to plan, challenge, correct and validate an event.
+
+---
+
+## Prompt 2 – Ivory Dreamscape Redesign
+
+**Objective:** Transform the application's visual identity into a premium Gen-Z creative-tech experience.
+
+Design direction:
+- Editorial luxury website.
+- Playful creative technology.
+- Soft 3D-inspired elements.
+- Dreamy pastel colours.
+- Floating agent cards and notifications.
+- Smooth scroll experiences.
+- Animated interactions.
+- Premium typography and visual hierarchy.
+
+**Design identity:** IVORY DREAMSCAPE.
+
+The prompt emphasized visual quality without sacrificing readability or functionality.
+
+---
+
+## Prompt 3 – Functional Corrections
+
+**Objective:** Fix misleading functionality and improve data consistency.
+
+Important instructions:
+1. Remove broken Live AI/Gemini integration and misleading labels.
+2. Keep Simulated Mode as the primary engine.
+3. Preserve unlimited custom event planning.
+4. Correct budget terminology.
+5. Recalculate all What-If scenario values consistently.
+6. Improve floating animations and transitions.
+7. Preserve the ivory pastel aesthetic.
+8. Verify the three-agent workflow and eight validation checks.
+
+---
+
+## Prompt 4 – Ultimate Final Refinement
+
+**Objective:** Deliver the final visual, animation and functional refinement.
+
+Major areas:
+- Complete hero redesign.
+- Premium floating animations.
+- Animated agent collaboration.
+- Workflow notifications.
+- Scroll-triggered animations.
+- Left-side workflow status redesign.
+- Preservation of all core features.
+- Budget and emergency reserve accuracy.
+- What-If scenario consistency.
+- Dynamic checklist updates.
+- Honest simulated-agent representation.
+- Final verdict experience.
+- Responsiveness and accessibility.
+
+---
+
+## Prompt 5 – Final Quality Assurance
+
+The final refinement prompt required verification of:
+
+1. Custom event creation.
+2. Complete three-agent workflow.
+3. Budget overspending detection and correction.
+4. Schedule conflict detection.
+5. Missing backup task detection.
+6. Guest increase scenario consistency.
+7. Budget reduction scenario consistency.
+8. Exact reset behavior.
+9. Verdict consistency with independent validation.
+10. Working animations.
+11. Functional navigation and buttons.
+12. Removal of broken Live AI references.
+
+**Final instruction:** Preserve the existing architecture and business logic. Prioritize correctness, premium animations, visual quality, consistent data, responsiveness and competition readiness.
+
+---
+
+## Implementation Honesty
+
+PlanCourt's submitted implementation uses a **Simulated Multi-Agent Engine** with deterministic TypeScript validation.
+
+The prompts include an optional Gemini integration request, but the final application does not claim to run three independent live AI models.
+
+The final product should be evaluated based on its actual implemented functionality, not every proposed feature in the original prompts.
+
+---
+
+## Project Links
+
+- **Live Demo:** https://plancourt-event-warroom-57wc.vercel.app
+- **GitHub:** https://github.com/boggulanandu-art/plancourt-event-warroom
+- **Development Platform:** Google AI Studio
+
+---
+
+**Built for PromptWars × Syntax Squad.**
